@@ -35,6 +35,7 @@ Update this README’s **Latest handoff** / **Open TODOs** lists when you add or
 
 ## Latest handoff
 
+- [2026-12-03-laravel-json-dos-bump-handoff.md](./2026-12-03-laravel-json-dos-bump-handoff.md) — Dependabot #1 high: Laravel JSON DoS; framework **12.75.0** / floor `^12.74.0`.
 - [2026-12-03-dependabot-npm-majors-handoff.md](./2026-12-03-dependabot-npm-majors-handoff.md) — Merged safe Dependabot minors; left npm/Vite/Tailwind/tinker **majors** open (not CVE); tip `29e967c`.
 - [2026-11-16-installer-401-vxt-handoff.md](./2026-11-16-installer-401-vxt-handoff.md) — `sarkapi_installer.sh`; guest JSON 401; drop `extensions/vxt`; stay on lab **.135**.
 - [2026-11-16-docs-install-lab135-handoff.md](./2026-11-16-docs-install-lab135-handoff.md) — Pages published; docs↔routes sync; install guide; lab install on **192.168.1.135**; API admin + endpoint smoke; tip `5f567e1`.
